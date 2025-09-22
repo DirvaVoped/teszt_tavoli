@@ -1,0 +1,1 @@
+bejelntkező funkció
